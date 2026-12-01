@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/*
+ * Monochrome poster look: charcoal background, off-white lines and type,
+ * light geometric sans (Jost) set in wide-tracked uppercase for headings.
+ */
+@theme {
+  --color-ink: #14181b;
+  --color-panel: #1b2024;
+  --color-raised: #232a2f;
+  --color-line: #2e353a;
+  --color-muted: #8a9298;
+  --color-paper: #ecebe7;
+  /* Primary actions are off-white on charcoal. */
+  --color-brand: #ecebe7;
+  --color-brand-hover: #ffffff;
+  --font-sans: var(--font-jost), "Futura", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-jost), "Futura", "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+/*
+ * Square corners everywhere, to match the poster style. This also covers
+ * things we don't render ourselves: the before/after slider's knob,
+ * Leaflet's controls and the browser's native form controls.
+ */
+*,
+::before,
+::after,
+::backdrop {
+  border-radius: 0 !important;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+input[type="color"]::-webkit-color-swatch {
+  border: none;
+}
+input[type="color"]::-moz-color-swatch {
+  border: none;
+}
+
+/* Range sliders: a thin track with a square thumb, instead of the native round one. */
+input[type="range"] {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--color-muted);
+}
+input[type="range"]::-moz-range-track {
+  height: 2px;
+  background: var(--color-muted);
+}
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  background: var(--color-paper);
+  border: none;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  background: var(--color-paper);
+  border: none;
+}
