@@ -1,12 +1,12 @@
-# TopoGen
+# topoX
 
-TopoGen generates topographic line art for climbers, hikers and outoor enthusists.
+topoX generates topographic line art for climbers, hikers and outoor enthusists.
 
 # Inspiration
 
 ![](https://raw.githubusercontent.com/0x130N/gitimg/main/1796162057358-unknownpleasures.jpg)
 
-Inspired by Joy Divison album Unknown Pleasures stacked data plot of radio pulses (above), TopoGen aims to generate similar style line art for topographic maps. This art can be exported as PNG or SVG for t-shirts, album covers, posters etc.
+Inspired by Joy Divison album Unknown Pleasures stacked data plot of radio pulses (above), topoX aims to generate similar style line art for topographic maps. This art can be exported as PNG or SVG for t-shirts, album covers, posters etc.
 
 # Project
 

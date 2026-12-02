@@ -58,7 +58,7 @@ export async function exportArt(opts: {
   jpegFallback: string;
   filename?: string;
 }) {
-  const name = opts.filename ?? "topogen";
+  const name = opts.filename ?? "topox";
   if (opts.format === "svg") {
     download(new Blob([opts.svg], { type: "image/svg+xml" }), `${name}.svg`);
   } else if (opts.format === "png") {

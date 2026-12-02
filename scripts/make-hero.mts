@@ -36,7 +36,7 @@ const MAP_ZOOM = 16;
 // Poster look: off-white lines on charcoal, matching the site theme.
 const LINE = "#ecebe7";
 const BACKGROUND = "#14181b";
-const USER_AGENT = "TopoGen hero generator (one-off build script)";
+const USER_AGENT = "topoX hero generator (one-off build script)";
 
 async function get(url: string): Promise<Buffer> {
   const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } });

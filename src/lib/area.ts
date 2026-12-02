@@ -76,8 +76,8 @@ export interface ArtStyle {
   backgroundOpacity: number;
 }
 
-const areaStore = sessionStore<Area>("topogen:area");
-const styleStore = sessionStore<ArtStyle>("topogen:style");
+const areaStore = sessionStore<Area>("topox:area");
+const styleStore = sessionStore<ArtStyle>("topox:style");
 
 export const getArea = areaStore.get;
 export const setArea = areaStore.set;
@@ -113,7 +113,7 @@ export interface CaptionSettings {
   name: string;
 }
 
-const captionStore = sessionStore<CaptionSettings>("topogen:caption");
+const captionStore = sessionStore<CaptionSettings>("topox:caption");
 export const DEFAULT_CAPTION: CaptionSettings = { enabled: true, name: "" };
 export const setCaption = captionStore.set;
 export const getCaption = (): CaptionSettings => ({ ...DEFAULT_CAPTION, ...captionStore.get() });

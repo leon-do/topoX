@@ -63,7 +63,7 @@ export function ExportModal({
         format,
         width,
         jpegFallback,
-        filename: (withCaption && slug(caption.name)) || "topogen",
+        filename: (withCaption && slug(caption.name)) || "topox",
       });
       onClose();
     } catch (err) {

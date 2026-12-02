@@ -1,6 +1,21 @@
 import Link from "next/link";
 import { HeroSlider } from "@/components/HeroSlider";
 import { primaryButton } from "@/components/buttons";
+import { GITHUB_URL, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
+
+// Structured data so search engines know this is a free web app.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: SITE_NAME,
+  url: SITE_URL,
+  description: SITE_DESCRIPTION,
+  applicationCategory: "DesignApplication",
+  operatingSystem: "Any",
+  browserRequirements: "Requires JavaScript",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  sameAs: [GITHUB_URL],
+};
 
 const FEATURES = [
   {
@@ -33,9 +48,14 @@ const heading = "font-display font-light uppercase tracking-[0.2em]";
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col">
+      <script
+        type="application/ld+json"
+        // JSON.stringify output with "<" escaped, so it can't close the script tag.
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <header className="border-b border-line">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <span className={`${heading} text-lg`}>TopoGen</span>
+          <span className={`${heading} text-lg normal-case`}>topoX</span>
           <Link href="/map" className="text-xs uppercase tracking-[0.25em] text-muted hover:text-paper">
             Open the map
           </Link>
@@ -51,7 +71,7 @@ export default function Home() {
             in lines
           </h1>
           <p className="mt-6 max-w-prose text-lg leading-relaxed text-muted">
-            TopoGen turns real terrain into minimal topographic line art. Pick a place, style the lines, and print it
+            Turn real terrain into minimal topographic line art. Pick a place, style the lines, and print it
             on a poster, a shirt or an album cover.
           </p>
           <Link href="/map" className={`${primaryButton} mt-10 inline-block px-10 py-3.5`}>
@@ -109,7 +129,7 @@ export default function Home() {
 
       <footer className="mt-auto border-t border-line px-6 py-8 text-center text-[11px] tracking-wide text-muted">
         <a
-          href="https://github.com/leon-do/topogen"
+          href={GITHUB_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-paper/80 hover:text-paper"
