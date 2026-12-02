@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BASE_OPEN_GRAPH, BASE_TWITTER } from "@/lib/site";
 import MapPage from "./MapPage";
 
-const title = "Make topographic line art · topoX";
+const title = "TOPOX";
 const description =
   "Search for a peak, crag or park, frame the terrain and turn it into contour line art. Style the lines and export SVG, PNG or JPEG.";
 

@@ -21,7 +21,7 @@ function siteUrl(): string {
 
 export const SITE_URL = siteUrl();
 
-export const SITE_NAME = "topoX";
+export const SITE_NAME = "TOPOX";
 export const SITE_TITLE = "topoX · Topographic line art generator";
 export const SITE_DESCRIPTION =
   "Turn any mountain, crag or trail into minimal topographic contour line art. Pick a place on the map, style the lines and download a print-ready SVG, PNG or JPEG for posters, shirts and album covers. Free, built on open elevation data.";
