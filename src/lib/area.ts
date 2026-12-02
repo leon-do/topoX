@@ -85,11 +85,10 @@ export const useArea = areaStore.use;
 
 export const DEFAULT_STYLE: ArtStyle = {
   interval: "auto",
-  lineColor: "#000000",
+  lineColor: "#ffffff",
   lineOpacity: 1,
   background: "#14181b",
-  // Fully transparent, so the map shows through the art.
-  backgroundOpacity: 0,
+  backgroundOpacity: 1,
 };
 
 export const setArtStyle = styleStore.set;

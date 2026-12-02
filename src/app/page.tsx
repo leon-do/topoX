@@ -54,11 +54,8 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <header className="border-b border-line">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <div className="mx-auto flex max-w-7xl items-center px-6 py-5">
           <span className={`${heading} text-lg normal-case`}>topoX</span>
-          <Link href="/map" className="text-xs uppercase tracking-[0.25em] text-muted hover:text-paper">
-            Open the map
-          </Link>
         </div>
       </header>
 
