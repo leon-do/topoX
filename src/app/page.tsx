@@ -68,8 +68,8 @@ export default function Home() {
             in lines
           </h1>
           <p className="mt-6 max-w-prose text-lg leading-relaxed text-muted">
-            Turn real terrain into minimal topographic line art. Pick a place, style the lines, and print it
-            on a poster, a shirt or an album cover.
+            Turn real terrain into minimal topographic contour line art. Pick any peak, crag or trail on the map,
+            style the lines, and print it on a poster, a shirt or an album cover.
           </p>
           <Link href="/map" className={`${primaryButton} mt-10 inline-block px-10 py-3.5`}>
             Start

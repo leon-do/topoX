@@ -270,7 +270,9 @@ export default function MapView() {
   const busy = moving || editing;
   const showArt = Boolean(artUrl) && !busy;
 
-  const status = demError ? `Could not load elevation data: ${demError}` : busy || (view && !dem) ? "Rendering…" : null;
+  // Elevation data for the framed area is still downloading.
+  const loading = Boolean(view) && !dem && !demError;
+  const status = demError ? `Could not load elevation data: ${demError}` : loading ? "Loading…" : busy ? "Rendering…" : null;
 
   const px = toPx(frame, stage.w, stage.h);
   const isDefaultFrame = (Object.keys(DEFAULT_FRAME) as (keyof FrameRect)[]).every(
@@ -475,6 +477,17 @@ export default function MapView() {
                   </span>
                 )}
               </div>
+
+              {loading && !busy && (
+                <div
+                  role="status"
+                  className="pointer-events-none absolute inset-0 flex items-center justify-center bg-ink/60"
+                >
+                  <span className="animate-pulse bg-ink px-4 py-2 text-xs tracking-[0.3em] text-paper uppercase">
+                    Loading elevation…
+                  </span>
+                </div>
+              )}
 
               {view && artUrl && (
                 <div
